@@ -1,18 +1,59 @@
-### Hi there, I'm Nacho 👋 [![Linkedin: nachovz](https://img.shields.io/badge/-nachovz-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/nachovz/)](https://www.linkedin.com/in/nachovz/) [![GitHub Nachovz](https://img.shields.io/github/followers/nachovz?label=follow&style=social)](https://github.com/nachovz)
+# Nacho Vz
 
-- 🎯 I'm passionate about all things web, especially [Typescript](https://www.typescriptlang.org/) and [ReactJS](https://react.dev/).
-- 🌱 Recent added interests: AI, Mobile Native.
-- ⚡ Fun fact: I'm a dad, and I love playing D&D 🐲🎲 and Strategy Board Games
+`Frontend / Full-Stack Engineer` building web experiences that feel fast, useful, and well-crafted.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nachovz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nachovz/)
+[![GitHub followers](https://img.shields.io/github/followers/nachovz?style=social)](https://github.com/nachovz)
+
+## What I work on
+
+- Building product-focused apps with `TypeScript`, `React`, and modern web tooling
+- Improving UX, performance, and developer experience (the part users don't see but feel)
+- Exploring `AI-assisted workflows` and `mobile-native` development
+
+## Engineer-to-engineer
+
+Things I care about when shipping software:
+
+- Clear UI states (`loading`, `empty`, `error`, `success`)
+- Maintainable code over clever code
+- Good defaults, predictable behavior, and clean handoffs
+- Fast iteration with enough testing to stay confident
+
+## Current toolbox
 
 <div align="center">
- 💻 My Tech Stack
 
-  [![TypeScript, JavaScript, React, NextJS, Remix, HTML, CSS, Tailwind, MaterialUI, GIT, Rails, Python, Flask, Firebase, WordPress](https://skillicons.dev/icons?i=ts,js,react,nextjs,remix,html,css,tailwind,materialui,git,rails,python,flask,firebase,wordpress)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,remix,html,css,tailwind,materialui,git,rails,python,flask,firebase,wordpress)](https://skillicons.dev)
 
-  My Stats
-  
-  [![GitHub Streak](https://streak-stats.demolab.com?user=nachovz&theme=dark&mode=weekly)](https://git.io/streak-stats)
-
-  <img height=175 alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=nachovz&show_icons=true&count_private=true&theme=dark&hide=contribs" />&nbsp;&nbsp;
-  <img height=175 alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nachovz&layout=compact&theme=dark&hide=csharp" />&nbsp;&nbsp;
 </div>
+
+## Stats (because engineers always scroll down here)
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=nachovz&theme=tokyonight&mode=weekly)](https://git.io/streak-stats)
+
+<img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=nachovz&show_icons=true&count_private=true&hide=contribs&theme=tokyonight" />
+<img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nachovz&layout=compact&theme=tokyonight&hide=csharp" />
+
+</div>
+
+## What I'm learning / experimenting with
+
+- AI features that improve real workflows (not just demos)
+- Better frontend architecture patterns for growing teams
+- Mobile-native concepts and cross-platform product thinking
+
+## Fun human context
+
+- Dad mode: always on
+- D&D + strategy board games enthusiast
+- Probably overthinking a UI detail while planning the next session
+
+## Let's connect
+
+If you're an engineer who likes product thinking, clean UI, and practical solutions, we’ll probably get along.
+
+- [LinkedIn](https://www.linkedin.com/in/nachovz/)
+- [GitHub](https://github.com/nachovz)
