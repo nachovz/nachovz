@@ -45,6 +45,15 @@ Things I care about when shipping software:
 - Better frontend architecture patterns for growing teams
 - Mobile-native concepts and cross-platform product thinking
 
+## Now
+
+What I’m actively doing lately (good place to keep this updated monthly):
+
+- Building with `TypeScript + React` and refining product UX details
+- Exploring practical `AI` integrations for real user workflows
+- Leveling up mobile-native thinking and cross-platform tradeoffs
+- Looking for elegant solutions to boring-but-important problems (DX, states, performance)
+
 ## Fun human context
 
 - Dad mode: always on
