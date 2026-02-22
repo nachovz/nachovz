@@ -11,6 +11,28 @@
 - Improving UX, performance, and developer experience (the part users don't see but feel)
 - Exploring `AI-assisted workflows` and `mobile-native` development
 
+## Featured projects (swap in your best 2-4)
+
+These are the repos I’d point another engineer to first:
+
+- **Project Name** - one-line product/problem summary
+  - Stack: `TypeScript`, `React`, `Node`, `Postgres`
+  - Why it’s interesting: performance work, architecture decisions, or a tricky UX flow
+  - What to look at: `frontend/src/...`, `backend/src/...`, tests, or docs
+  - Outcome: shipped feature, measurable impact, or key learning
+
+- **Project Name** - one-line product/problem summary
+  - Stack: `Next.js`, `Tailwind`, `API integrations`
+  - Why it’s interesting: real-world constraints, tradeoffs, and implementation details
+  - What to look at: component patterns, data fetching, or state management
+  - Outcome: developer experience improvement, speed, or maintainability win
+
+- **Project Name** - one-line product/problem summary
+  - Stack: `Mobile / AI / Automation` (pick what matches)
+  - Why it’s interesting: experimentation with a practical use case
+  - What to look at: the core workflow, architecture notes, and edge cases
+  - Outcome: prototype, production feature, or lessons learned
+
 ## Engineer-to-engineer
 
 Things I care about when shipping software:
