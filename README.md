@@ -1,26 +1,28 @@
 # Nacho Vz
 
-`Frontend / Full-Stack Engineer` building web experiences that feel fast, useful, and well-crafted.
+```txt
+> role: Frontend / Full-Stack Engineer
+> mission: build fast, useful, well-crafted product experiences
+> status: shipping + learning + iterating
+```
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nachovz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nachovz/)
-[![GitHub followers](https://img.shields.io/github/followers/nachovz?style=social)](https://github.com/nachovz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nachovz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nachovz/)
+[![GitHub followers](https://img.shields.io/github/followers/nachovz?style=for-the-badge&label=Followers)](https://github.com/nachovz)
 
-## What I work on
+## Build log
 
-- Building product-focused apps with `TypeScript`, `React`, and modern web tooling
-- Improving UX, performance, and developer experience (the part users don't see but feel)
-- Exploring `AI-assisted workflows` and `mobile-native` development
+- I build product-focused apps with `TypeScript`, `React`, and modern web tooling
+- I care about UX, performance, and developer experience (the invisible quality users still feel)
+- I’m exploring `AI-assisted workflows` and `mobile-native` development
 
-## Engineer-to-engineer
+## Engineering values (the boring stuff that actually matters)
 
-Things I care about when shipping software:
-
-- Clear UI states (`loading`, `empty`, `error`, `success`)
-- Maintainable code over clever code
-- Good defaults, predictable behavior, and clean handoffs
+- Clear UI states: `loading`, `empty`, `error`, `success`
+- Maintainable code > clever code
+- Predictable behavior, good defaults, and clean handoffs
 - Fast iteration with enough testing to stay confident
 
-## Current toolbox
+## Loadout
 
 <div align="center">
 
@@ -28,7 +30,7 @@ Things I care about when shipping software:
 
 </div>
 
-## Stats (because engineers always scroll down here)
+## Scoreboard (yes, you were going to scroll here)
 
 <div align="center">
 
@@ -39,21 +41,21 @@ Things I care about when shipping software:
 
 </div>
 
-## What I'm learning / experimenting with
+## Current quests
 
 - AI features that improve real workflows (not just demos)
-- Better frontend architecture patterns for growing teams
+- Frontend architecture patterns that help growing teams move faster
 - Mobile-native concepts and cross-platform product thinking
 
-## Fun human context
+## Human patch notes
 
 - Dad mode: always on
 - D&D + strategy board games enthusiast
-- Probably overthinking a UI detail while planning the next session
+- Frequently tuning UI details after the feature is "done"
 
-## Let's connect
+## Party invite
 
-If you're an engineer who likes product thinking, clean UI, and practical solutions, we’ll probably get along.
+If you like product thinking, clean UI, and practical engineering, we’ll probably get along.
 
 - [LinkedIn](https://www.linkedin.com/in/nachovz/)
 - [GitHub](https://github.com/nachovz)
